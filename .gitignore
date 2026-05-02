@@ -1,3 +1,6 @@
 .pio/
 .vscode/
 include/user_config.h
+
+build_out.txt
+build_output.txt
