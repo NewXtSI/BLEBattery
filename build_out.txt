@@ -1,0 +1,2 @@
+﻿Processing esp32-c3-supermini (platform: espressif32; board: lolin_c3_mini; framework: arduino)
+--------------------------------------------------------------------------------

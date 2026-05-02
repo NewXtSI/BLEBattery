@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 BLEBattery Contributors
+// See LICENSE file for full license text.
+#pragma once
+// ---------------------------------------------------------------------------
+// Vorlage für user_config.h – Datei kopieren und als user_config.h speichern
+// ---------------------------------------------------------------------------
+
+// Charger-MAC (optional, leer lassen um per Name/UUID zu suchen)
+//#define TARGET_DEVICE_ADDR  "AA:BB:CC:DD:EE:FF"
+
+// WiFi
+#define WIFI_SSID        "your-ssid"
+#define WIFI_PASS        "your-password"
+
+// MQTT
+#define MQTT_BROKER      "192.168.1.x"
+#define MQTT_PORT        1883
+#define MQTT_USER        "mqtt-user"
+#define MQTT_PASS        "mqtt-password"
+#define MQTT_CLIENT_ID   "esp32-btcharger"
+#define MQTT_TOPIC       "solar/btcharger"
